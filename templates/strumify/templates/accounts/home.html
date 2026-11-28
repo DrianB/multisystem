@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Home - Strumify</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      background-color: #f6f1eb;
+      color: #2b2623;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      font-family: "Poppins", sans-serif;
+    }
+
+    button,
+    input,
+    select,
+    textarea,
+    a {
+      font-family: inherit;
+    }
+
+    .navbar {
+      background-color: #ffffff;
+      border-bottom: 1px solid #e7dfd5;
+      padding: 16px 48px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .brand {
+      font-size: 1.3rem;
+      font-weight: 700;
+      color: #1f1b18;
+      text-decoration: none;
+    }
+
+    .nav-right {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .user-greeting {
+      font-size: 0.9rem;
+      color: #7c7269;
+    }
+
+    .logout-btn {
+      padding: 8px 16px;
+      background-color: #633f24;
+      color: #ffffff;
+      text-decoration: none;
+      border-radius: 6px;
+      font-size: 0.85rem;
+      font-weight: 600;
+    }
+
+    .logout-btn:hover {
+      background-color: #4e311b;
+    }
+
+    .main-content {
+      flex: 1;
+      max-width: 960px;
+      width: 100%;
+      margin: 0 auto;
+      padding: 40px 24px;
+    }
+
+    .welcome-banner {
+      background-color: #ffffff;
+      border: 1px solid #e7dfd5;
+      border-radius: 16px;
+      padding: 32px;
+      margin-bottom: 28px;
+    }
+
+    .welcome-banner h1 {
+      font-size: 1.75rem;
+      font-weight: 700;
+      color: #1f1b18;
+      margin-bottom: 8px;
+    }
+
+    .welcome-banner p {
+      font-size: 0.92rem;
+      color: #7c7269;
+      line-height: 1.5;
+      max-width: 560px;
+    }
+
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background-color: #ffffff;
+      border: 1px solid #e7dfd5;
+      border-radius: 14px;
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .card-tag {
+      display: inline-block;
+      font-size: 0.75rem;
+      font-weight: 600;
+      color: #c4622d;
+      margin-bottom: 8px;
+    }
+
+    .card h3 {
+      font-size: 1.15rem;
+      color: #1f1b18;
+      margin-bottom: 8px;
+    }
+
+    .card p {
+      font-size: 0.86rem;
+      color: #7c7269;
+      line-height: 1.45;
+      margin-bottom: 18px;
+    }
+
+    .card-link {
+      color: #c4622d;
+      text-decoration: none;
+      font-size: 0.85rem;
+      font-weight: 600;
+    }
+
+    .card-link:hover {
+      text-decoration: underline;
+    }
+
+    .footer {
+      text-align: center;
+      padding: 20px;
+      font-size: 0.8rem;
+      color: #8c8278;
+    }
+
+    .modal-overlay {
+      position: fixed;
+      inset: 0;
+      background-color: rgba(31, 27, 24, 0.55);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      z-index: 1000;
+      padding: 16px;
+    }
+
+    .modal-box {
+      background-color: #ffffff;
+      border: 1px solid #e7dfd5;
+      width: 100%;
+      max-width: 380px;
+      padding: 32px 28px;
+      border-radius: 16px;
+      text-align: center;
+      box-shadow: 0 14px 32px rgba(31, 27, 24, 0.16);
+      animation: popIn 0.2s ease-out;
+    }
+
+    @keyframes popIn {
+      from {
+        transform: scale(0.92);
+        opacity: 0;
+      }
+      to {
+        transform: scale(1);
+        opacity: 1;
+      }
+    }
+
+    .modal-icon {
+      width: 48px;
+      height: 48px;
+      margin: 0 auto 14px;
+      border-radius: 50%;
+      background-color: #f6f1eb;
+      color: #633f24;
+      font-size: 1.3rem;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .modal-box h3 {
+      font-size: 1.4rem;
+      font-weight: 700;
+      color: #1f1b18;
+      margin-bottom: 8px;
+    }
+
+    .modal-box p {
+      font-size: 0.9rem;
+      color: #7c7269;
+      line-height: 1.45;
+      margin-bottom: 22px;
+    }
+
+    .modal-actions {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .modal-btn {
+      width: 100%;
+      padding: 11px;
+      background-color: #633f24;
+      color: #ffffff;
+      border: none;
+      border-radius: 6px;
+      font-size: 0.95rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .modal-btn:hover {
+      background-color: #4e311b;
+    }
+
+    .modal-logout-btn {
+      display: block;
+      width: 100%;
+      padding: 10px;
+      background-color: #f6f1eb;
+      color: #c4622d;
+      border: 1px solid #d8d2cb;
+      border-radius: 6px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    .modal-logout-btn:hover {
+      border-color: #c4622d;
+    }
+
+    @media (max-width: 600px) {
+      .navbar {
+        padding: 14px 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  {% if messages %}
+  <p style="display:none;">DEBUG MESSAGES: {% for m in messages %}[{{ m.tags }}: {{ m }}]{% endfor %}</p>
+    {% for message in messages %}
+      {% if "login_popup" in message.tags %}
+        <div class="modal-overlay" id="statusModal">
+          <div class="modal-box">
+            <div class="modal-icon">&#10003;</div>
+            <h3>Log In Successful</h3>
+            <p>{{ message }}</p>
+            <div class="modal-actions">
+              <button type="button" class="modal-btn" onclick="closeModal()">Continue</button>
+              <a href="{% url 'logout' %}" class="modal-logout-btn">Log Out</a>
+            </div>
+          </div>
+        </div>
+      {% elif "register_popup" in message.tags %}
+        <div class="modal-overlay" id="statusModal">
+          <div class="modal-box">
+            <div class="modal-icon">&#9834;</div>
+            <h3>Account Created</h3>
+            <p>{{ message }}</p>
+            <div class="modal-actions">
+              <button type="button" class="modal-btn" onclick="closeModal()">Start Playing</button>
+              <a href="{% url 'logout' %}" class="modal-logout-btn">Log Out</a>
+            </div>
+          </div>
+        </div>
+      {% endif %}
+    {% endfor %}
+  {% endif %}
+
+  <header class="navbar">
+    <a href="{% url 'home' %}" class="brand">&#9834; Strumify</a>
+    <div class="nav-right">
+      <span class="user-greeting">
+        Hello, <strong>{{ request.user.first_name|default:request.user.email }}</strong>
+      </span>
+      <a href="{% url 'logout' %}" class="logout-btn">Log Out</a>
+    </div>
+  </header>
+
+  <main class="main-content">
+    <section class="welcome-banner">
+      <h1>Welcome back, {{ request.user.first_name|default:"Guitarist" }}!</h1>
+      <p>
+        Pick up right where you left off. Explore beginner chords, practice your favorite songs, and build your rhythm at your own pace.
+      </p>
+    </section>
+
+    <section class="cards-grid">
+      <div class="card">
+        <div>
+          <span class="card-tag">CHORDS</span>
+          <h3>Essential Open Chords</h3>
+          <p>Master C, G, D, Em, and Am with clean finger placement and smooth transitions.</p>
+        </div>
+        <a href="#" class="card-link">Start Lesson &rarr;</a>
+      </div>
+
+      <div class="card">
+        <div>
+          <span class="card-tag">SONGS</span>
+          <h3>Beginner Songbook</h3>
+          <p>Play along with simple 3- and 4-chord acoustic tracks at a comfortable tempo.</p>
+        </div>
+        <a href="#" class="card-link">Browse Songs &rarr;</a>
+      </div>
+
+      <div class="card">
+        <div>
+          <span class="card-tag">PRACTICE</span>
+          <h3>Daily Strumming Drills</h3>
+          <p>Build steady timing and strumming patterns with short 10-minute exercises.</p>
+        </div>
+        <a href="#" class="card-link">Practice Now &rarr;</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    &#9834; Start playing today — Strumify
+  </footer>
+
+  <script>
+    function closeModal() {
+      const modal = document.getElementById("statusModal");
+      if (modal) {
+        modal.style.display = "none";
+      }
+    }
+
+    window.addEventListener("click", function (event) {
+      const modal = document.getElementById("statusModal");
+      if (event.target === modal) {
+        closeModal();
+      }
+    });
+  </script>
+</body>
+</html>

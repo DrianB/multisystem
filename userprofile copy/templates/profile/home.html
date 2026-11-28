@@ -1,0 +1,133 @@
+
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ profile.name }} | Profile</title>
+    <link rel="stylesheet" href="{% static 'profile/css/style.css' %}">
+</head>
+<body>
+
+<nav class="navbar">
+    <div class="logo">facebook</div>
+
+    <div class="nav-search">
+        Search Facebook
+    </div>
+
+    <div class="nav-icons">
+        <span>⌂</span>
+        <span>♙</span>
+        <span>☰</span>
+    </div>
+</nav>
+
+<main class="container">
+
+    <section class="profile-section">
+
+        <div class="cover-photo">
+            {% if profile.cover_photo %}
+                <img src="{{ profile.cover_photo.url }}" alt="Cover photo">
+            {% else %}
+                <div class="default-cover"></div>
+            {% endif %}
+        </div>
+
+        <div class="profile-details">
+
+            <div class="profile-picture">
+                {% if profile.profile_picture %}
+                    <img src="{{ profile.profile_picture.url }}" alt="Profile picture">
+                {% else %}
+                    <div class="placeholder">👤</div>
+                {% endif %}
+            </div>
+
+            <div class="profile-info">
+                <h1>{{ profile.name }}</h1>
+                <p>{{ profile.bio }}</p>
+                <span>📍 {{ profile.location }}</span>
+            </div>
+
+            <button class="edit-btn" onclick="document.getElementById('edit-profile').scrollIntoView({behavior:'smooth'})">
+                ✎ Edit Profile
+            </button>
+
+        </div>
+
+        <div class="profile-nav">
+            <a href="#">Posts</a>
+            <a href="#">About</a>
+            <a href="#">Friends</a>
+            <a href="#">Photos</a>
+            <a href="#">Videos</a>
+        </div>
+
+    </section>
+
+    <div class="content-grid">
+
+        <section class="left-column">
+
+            <div class="card">
+                <h2>Intro</h2>
+                <p>👤 {{ profile.name }}</p>
+                <p>📍 Lives in {{ profile.location }}</p>
+                <p>🌐 Digital Creator</p>
+            </div>
+
+            <div class="card">
+                <h2>Photos</h2>
+                {% if profile.profile_picture %}
+                    <img class="small-photo" src="{{ profile.profile_picture.url }}" alt="Profile">
+                {% else %}
+                    <p>No photos uploaded yet.</p>
+                {% endif %}
+            </div>
+
+        </section>
+
+        <section class="right-column">
+
+            <div class="card" id="edit-profile">
+                <h2>Edit Profile</h2>
+
+                <form method="POST" enctype="multipart/form-data">
+                    {% csrf_token %}
+
+                    <label>Full Name</label>
+                    <input type="text" name="name" value="{{ profile.name }}" required>
+
+                    <label>Bio</label>
+                    <textarea name="bio">{{ profile.bio }}</textarea>
+
+                    <label>Location</label>
+                    <input type="text" name="location" value="{{ profile.location }}">
+
+                    <label>Profile Picture</label>
+                    <input type="file" name="profile_picture" accept="image/*">
+
+                    <label>Cover Photo</label>
+                    <input type="file" name="cover_photo" accept="image/*">
+
+                    <button type="submit" class="save-btn">Save Changes</button>
+                </form>
+            </div>
+
+            <div class="card">
+                <h2>Posts</h2>
+                <p>Welcome to my Facebook-inspired profile page!</p>
+            </div>
+
+        </section>
+
+    </div>
+
+</main>
+
+</body>
+</html>

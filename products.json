@@ -1,0 +1,182 @@
+[
+    {
+        "id": 1,
+        "name": "iPhone 13 Pro Max 256GB",
+        "category": "Smartphones & Gadgets",
+        "description": "6.7-inch Super Retina XDR display with ProMotion, A15 Bionic chip, Sierra Blue.",
+        "price": "48990.00",
+        "stock": 12,
+        "created_at": "2026-11-24T02:38:59.130925+08:00"
+    },
+    {
+        "id": 2,
+        "name": "iPhone 15 Pro 128GB",
+        "category": "Smartphones & Gadgets",
+        "description": "Titanium design, A17 Pro chip, 48MP main camera system, USB-C.",
+        "price": "62990.00",
+        "stock": 10,
+        "created_at": "2026-11-24T02:38:59.227820+08:00"
+    },
+    {
+        "id": 3,
+        "name": "iPhone 14 128GB",
+        "category": "Smartphones & Gadgets",
+        "description": "6.1-inch OLED display, A15 Bionic, Dual-camera system with Photonic Engine.",
+        "price": "41990.00",
+        "stock": 18,
+        "created_at": "2026-11-24T02:38:59.254855+08:00"
+    },
+    {
+        "id": 4,
+        "name": "Galaxy S24 Ultra 512GB",
+        "category": "Smartphones & Gadgets",
+        "description": "6.8-inch QHD+ Dynamic AMOLED 2X, Snapdragon 8 Gen 3, built-in S Pen.",
+        "price": "74990.00",
+        "stock": 9,
+        "created_at": "2026-11-24T02:38:59.327447+08:00"
+    },
+    {
+        "id": 5,
+        "name": "Galaxy A55 5G 256GB",
+        "category": "Smartphones & Gadgets",
+        "description": "6.6-inch Super AMOLED 120Hz, Exynos 1480, 50MP OIS triple camera.",
+        "price": "24990.00",
+        "stock": 25,
+        "created_at": "2026-11-24T02:38:59.354572+08:00"
+    },
+    {
+        "id": 6,
+        "name": "Galaxy Z Flip 5 256GB",
+        "category": "Smartphones & Gadgets",
+        "description": "Compact foldable smartphone with 3.4-inch Flex Window cover screen.",
+        "price": "52990.00",
+        "stock": 7,
+        "created_at": "2026-11-24T02:38:59.379277+08:00"
+    },
+    {
+        "id": 7,
+        "name": "Xiaomi 14 512GB",
+        "category": "Smartphones & Gadgets",
+        "description": "Leica Summilux optical lens, Snapdragon 8 Gen 3, 90W HyperCharge.",
+        "price": "45990.00",
+        "stock": 14,
+        "created_at": "2026-11-24T02:38:59.407547+08:00"
+    },
+    {
+        "id": 8,
+        "name": "Redmi Note 13 Pro+ 5G",
+        "category": "Smartphones & Gadgets",
+        "description": "200MP OIS camera, 1.5K curved AMOLED display, 120W HyperCharge.",
+        "price": "20990.00",
+        "stock": 30,
+        "created_at": "2026-11-24T02:38:59.431133+08:00"
+    },
+    {
+        "id": 9,
+        "name": "POCO X6 Pro 5G 512GB",
+        "category": "Smartphones & Gadgets",
+        "description": "Dimensity 8300-Ultra flagship processor, 120Hz Flow AMOLED display.",
+        "price": "16990.00",
+        "stock": 28,
+        "created_at": "2026-11-24T02:38:59.459095+08:00"
+    },
+    {
+        "id": 10,
+        "name": "POCO F6 5G 256GB",
+        "category": "Smartphones & Gadgets",
+        "description": "Snapdragon 8s Gen 3, 50MP Sony IMX882 OIS camera, 90W turbo charging.",
+        "price": "19490.00",
+        "stock": 22,
+        "created_at": "2026-11-24T02:38:59.483495+08:00"
+    },
+    {
+        "id": 11,
+        "name": "AirPods Pro 2nd Gen USB-C",
+        "category": "Audio & Wearables",
+        "description": "Active Noise Cancellation, Adaptive Audio, Personalized Spatial Audio, MagSafe case.",
+        "price": "14990.00",
+        "stock": 31,
+        "created_at": "2026-11-24T02:38:59.508993+08:00"
+    },
+    {
+        "id": 12,
+        "name": "Galaxy Watch 6 44mm LTE",
+        "category": "Audio & Wearables",
+        "description": "Sapphire crystal glass, personalized heart rate zones, sleep coaching, graphite.",
+        "price": "18990.00",
+        "stock": 15,
+        "created_at": "2026-11-24T02:38:59.533090+08:00"
+    },
+    {
+        "id": 13,
+        "name": "Sony WH-1000XM5 Wireless Headphones",
+        "category": "Audio & Wearables",
+        "description": "Industry-leading noise cancellation, 30-hour battery life, crystal-clear hands-free calls.",
+        "price": "19990.00",
+        "stock": 11,
+        "created_at": "2026-11-24T02:38:59.556858+08:00"
+    },
+    {
+        "id": 14,
+        "name": "Keychron K2 Pro Mechanical Keyboard",
+        "category": "Computer Accessories",
+        "description": "75% wireless QMK/VIA mechanical keyboard, hot-swappable tactile switches, RGB backlight.",
+        "price": "5490.00",
+        "stock": 24,
+        "created_at": "2026-11-24T02:38:59.584435+08:00"
+    },
+    {
+        "id": 15,
+        "name": "Logitech MX Master 3S Wireless Mouse",
+        "category": "Computer Accessories",
+        "description": "8000 DPI darkfield sensor, quiet clicks, MagSpeed electromagnetic scrolling.",
+        "price": "5890.00",
+        "stock": 27,
+        "created_at": "2026-11-24T02:38:59.608875+08:00"
+    },
+    {
+        "id": 16,
+        "name": "Ugreen 65W GaN 3-Port Fast Charger",
+        "category": "Chargers & Power",
+        "description": "Compact GaN tech with two USB-C PD ports and one USB-A port for laptops and phones.",
+        "price": "1690.00",
+        "stock": 0,
+        "created_at": "2026-11-24T02:38:59.634913+08:00"
+    },
+    {
+        "id": 17,
+        "name": "Anker 20000mAh 45W PD Power Bank",
+        "category": "Chargers & Power",
+        "description": "High-capacity portable battery with bidirectional USB-C fast charging and LED display.",
+        "price": "2890.00",
+        "stock": 19,
+        "created_at": "2026-11-24T02:38:59.660320+08:00"
+    },
+    {
+        "id": 18,
+        "name": "Peak Design Travel Backpack 25L",
+        "category": "Bags & Cases",
+        "description": "Weatherproof recycled nylon shell, padded 16-inch laptop sleeve, hidden passport pocket.",
+        "price": "11490.00",
+        "stock": 8,
+        "created_at": "2026-11-24T02:38:59.689372+08:00"
+    },
+    {
+        "id": 19,
+        "name": "Spigen MagSafe Clear Case",
+        "category": "Bags & Cases",
+        "description": "Anti-yellowing polycarbonate back, shock-absorbent bumper, built-in magnetic ring.",
+        "price": "1490.00",
+        "stock": 45,
+        "created_at": "2026-11-24T02:38:59.713152+08:00"
+    },
+    {
+        "id": 20,
+        "name": "Samsung Portable SSD 1TB USB 3.2",
+        "category": "Storage & Memory",
+        "description": "Up to 1050MB/s read speeds, shock-resistant aluminum body, password protection.",
+        "price": "5990.00",
+        "stock": 20,
+        "created_at": "2026-11-24T02:38:59.736207+08:00"
+    }
+]

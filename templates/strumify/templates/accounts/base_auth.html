@@ -1,0 +1,62 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>{% block title %}Strumify{% endblock %}</title>
+  <link rel="stylesheet" href="{% static 'accounts/css/auth.css' %}" />
+</head>
+<body>
+  <div class="auth-container">
+    <div class="left-panel">
+      <div>
+        <div class="brand-name">&#9834; Strumify</div>
+        <h1 class="hero-title">Your guitar journey starts here.</h1>
+        <p class="hero-subtitle">
+          Learn chords, practice songs, and develop your guitar skills at your own pace.
+        </p>
+
+        <div class="guitar-box">
+          <!-- Drop your image as guitar.jpg inside accounts/static/accounts/images/ -->
+          <img src="{% static 'accounts/images/guitar.jpg' %}" alt="Guitar image placeholder" />
+        </div>
+      </div>
+
+      <div class="footer-note">&#9834; Start playing today</div>
+    </div>
+
+    <div class="right-panel">
+      <div class="form-wrapper">
+        {% if messages %}
+          {% for message in messages %}
+            <div class="messages">{{ message }}</div>
+          {% endfor %}
+        {% endif %}
+
+        {% block content %}{% endblock %}
+      </div>
+    </div>
+  </div>
+
+    <script>
+    function togglePassword(inputId, btn) {
+        const input = document.getElementById(inputId);
+        const icon = btn.querySelector("img");
+
+        if (input.type === "password") {
+        input.type = "text";
+        if (icon && icon.dataset.closed) {
+            icon.src = icon.dataset.closed;
+        }
+        } else {
+        input.type = "password";
+        if (icon && icon.dataset.open) {
+            icon.src = icon.dataset.open;
+        }
+        }
+    }
+    </script>
+</body>
+</html>
+

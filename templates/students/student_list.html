@@ -1,0 +1,31 @@
+{% extends 'students/base.html' %}
+
+{% block content %}
+
+<h1>Student List</h1>
+
+<div class="student-list">
+
+    {% for student in students %}
+
+        <a href="{% url 'student_detail' student.id %}"
+           class="student-card">
+
+            <h3>
+                {{ student.first_name }}
+                {{ student.last_name }}
+            </h3>
+
+            <p>Student ID: {{ student.student_id }}</p>
+
+        </a>
+
+    {% empty %}
+
+        <p>No students found.</p>
+
+    {% endfor %}
+
+</div>
+
+{% endblock %}
